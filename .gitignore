@@ -1,0 +1,51 @@
+# 凭证与本地配置（严禁提交）
+.env
+.env.*
+!.env.example
+data/
+*.credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行时产物
+out/
+tmp/
+*.mp3
+*.mp4
+*.wav
+*.srt
+
+# 日志
+*.log
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Added by backup hygiene audit
+*.pem
+*.key
+*.pfx
+credentials.json
+secrets.json
+cookies.txt
+cookies.json
+token.json
+*secret*
+*cookie*
+*credential*
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.tmp
+logs/
+output/
+node_modules/
